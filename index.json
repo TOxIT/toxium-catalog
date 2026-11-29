@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-06T21:55:19.140Z",
+  "updatedAt": "2026-11-29T17:28:20.920Z",
   "packs": [
     {
       "id": "vanilla-vibe",
@@ -45,12 +45,12 @@
       "minecraftVersion": "1.21.11",
       "loaderType": "fabric",
       "loaderVersion": "0.19.1",
-      "latestReleaseId": "vanilla-vibe-0.0.7-hf1",
-      "releaseVersion": "0.0.7",
+      "latestReleaseId": "vanilla-vibe-0.0.8",
+      "releaseVersion": "0.0.8",
       "releaseChannel": "stable",
       "artifactFormat": "zip",
-      "artifactSizeBytes": 589835852,
-      "artifactUrl": "https://github.com/TOxIT/toxium-packs/releases/download/vanilla-vibe-v0.0.7/vanilla-vibe-0.0.7.zip",
+      "artifactSizeBytes": 209108218,
+      "artifactUrl": "https://github.com/TOxIT/toxium-packs/releases/download/vanilla-vibe-v0.0.8/vanilla-vibe-0.0.8.zip",
       "manifestUrl": "./packs/vanilla-vibe/manifest.json",
       "iconUrl": null,
       "heroImageUrl": null,
@@ -68,8 +68,7 @@
         }
       },
       "draft": false,
-      "featured": true,
-      "hotfixRevision": 1
+      "featured": true
     },
     {
       "id": "aerocratia",
