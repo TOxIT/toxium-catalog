@@ -22,11 +22,11 @@
     "requiresLauncherVersion": ">=0.1.0"
   },
   "minecraft": {
-    "version": "1.21.11"
+    "version": "1.21.1"
   },
   "loader": {
     "type": "fabric",
-    "version": "0.19.1"
+    "version": "0.16.10"
   },
   "java": {
     "majorVersion": 21,
@@ -34,13 +34,13 @@
   },
   "loaderPreparation": {
     "strategy": "installer-client",
-    "versionJsonPath": "versions/fabric-loader-0.19.1-1.21.11/fabric-loader-0.19.1-1.21.11.json",
+    "versionJsonPath": "versions/fabric-loader-0.16.10-1.21.1/fabric-loader-0.16.10-1.21.11.json",
     "mainClass": "net.fabricmc.loader.impl.launch.knot.KnotClient",
-    "argumentsProfile": "fabric-loader-0.19.1-1.21.11"
+    "argumentsProfile": "fabric-loader-0.16.10-1.21.1"
   },
   "launchPreparation": {
     "metadataFiles": [
-      "versions/fabric-loader-0.19.1-1.21.11/fabric-loader-0.19.1-1.21.11.json"
+      "versions/fabric-loader-0.16.10-1.21.1/fabric-loader-0.16.10-1.21.1.json"
     ],
     "librariesDir": "libraries",
     "assetsDir": "assets",
@@ -51,7 +51,7 @@
     ],
     "recommendedGameArgs": [
       "--version",
-      "fabric-loader-0.19.1-1.21.11"
+      "fabric-loader-0.16.10-1.21.1"
     ]
   },
   "preserveRules": {
