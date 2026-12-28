@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T17:28:20.920Z",
+  "updatedAt": "2026-12-28T20:10:12.409Z",
   "packs": [
     {
       "id": "vanilla-vibe",
@@ -42,9 +42,9 @@
         "Create Optical Mod",
         "Create Railways Navigator"
       ],
-      "minecraftVersion": "1.21.1",
+      "minecraftVersion": "1.21.11",
       "loaderType": "fabric",
-      "loaderVersion": "0.16.10",
+      "loaderVersion": "0.19.1",
       "latestReleaseId": "vanilla-vibe-0.0.8",
       "releaseVersion": "0.0.8",
       "releaseChannel": "stable",
@@ -113,12 +113,12 @@
       "minecraftVersion": "1.21.1",
       "loaderType": "neoforge",
       "loaderVersion": "21.1.250",
-      "latestReleaseId": "aerocratia-0.0.15",
-      "releaseVersion": "0.0.15",
+      "latestReleaseId": "aerocratia-0.0.16",
+      "releaseVersion": "0.0.16",
       "releaseChannel": "stable",
       "artifactFormat": "zip",
-      "artifactSizeBytes": 871162319,
-      "artifactUrl": "https://github.com/TOxIT/toxium-packs/releases/download/aerocratia-v0.0.15/aerocratia-0.0.15.zip",
+      "artifactSizeBytes": 866104589,
+      "artifactUrl": "https://github.com/TOxIT/toxium-packs/releases/download/aerocratia-v0.0.16/aerocratia-0.0.16.zip",
       "manifestUrl": "./packs/aerocratia/manifest.json",
       "iconUrl": null,
       "heroImageUrl": "./packs/aerocratia/hero.png",
