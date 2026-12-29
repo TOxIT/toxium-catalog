@@ -29,7 +29,7 @@
   },
   "loader": {
     "type": "neoforge",
-    "version": "21.1.250"
+    "version": "21.1.267"
   },
   "java": {
     "majorVersion": 21,
@@ -37,13 +37,13 @@
   },
   "loaderPreparation": {
     "strategy": "installer-client",
-    "versionJsonPath": "versions/neoforge-21.1.250/neoforge-21.1.250.json",
+    "versionJsonPath": "versions/neoforge-21.1.267/neoforge-21.1.267.json",
     "mainClass": "cpw.mods.bootstraplauncher.BootstrapLauncher",
-    "argumentsProfile": "neoforge-21.1.250"
+    "argumentsProfile": "neoforge-21.1.267"
   },
   "launchPreparation": {
     "metadataFiles": [
-      "versions/neoforge-21.1.250/neoforge-21.1.250.json"
+      "versions/neoforge-21.1.267/neoforge-21.1.267.json"
     ],
     "librariesDir": "libraries",
     "assetsDir": "assets",
@@ -54,7 +54,7 @@
     ],
     "recommendedGameArgs": [
       "--version",
-      "neoforge-21.1.250"
+      "neoforge-21.1.267"
     ]
   },
   "preserveRules": {
