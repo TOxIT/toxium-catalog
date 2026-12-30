@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T21:01:25.288Z",
+  "updatedAt": "2026-12-30T19:43:40.561Z",
   "packs": [
     {
       "id": "vanilla-vibe",
@@ -113,12 +113,12 @@
       "minecraftVersion": "1.21.1",
       "loaderType": "neoforge",
       "loaderVersion": "21.1.267",
-      "latestReleaseId": "aerocratia-0.0.16-hf1",
-      "releaseVersion": "0.0.16",
+      "latestReleaseId": "aerocratia-0.0.17",
+      "releaseVersion": "0.0.17",
       "releaseChannel": "stable",
       "artifactFormat": "zip",
-      "artifactSizeBytes": 866104589,
-      "artifactUrl": "https://github.com/TOxIT/toxium-packs/releases/download/aerocratia-v0.0.16/aerocratia-0.0.16.zip",
+      "artifactSizeBytes": 876574961,
+      "artifactUrl": "https://github.com/TOxIT/toxium-packs/releases/download/aerocratia-v0.0.17/aerocratia-0.0.17.zip",
       "manifestUrl": "./packs/aerocratia/manifest.json",
       "iconUrl": null,
       "heroImageUrl": "./packs/aerocratia/hero.png",
@@ -143,8 +143,7 @@
         }
       },
       "draft": false,
-      "featured": false,
-      "hotfixRevision": 1
+      "featured": false
     },
     {
       "id": "Military",
