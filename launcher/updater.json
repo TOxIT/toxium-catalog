@@ -1,12 +1,12 @@
 {
-  "version": "0.1.22",
-  "notes": "Toxium Launcher 0.1.22 release.",
-  "pub_date": "2026-11-06T20:34:52.891Z",
+  "version": "0.2.0",
+  "notes": "Toxium Launcher 0.2.0 release.",
+  "pub_date": "2026-12-31T00:20:16.489Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTm52OVFEQVM3UUE2emdXaU0wa1RFZ294TUsyYXhYbTJDbGJ0MW9HSm5UZjZUQlk2OVhaOTU5aVNKNFk3bDM0TnFhb0lHWk1UTzUrZUYzcVVvWEFNd2VnYTB0Q1ZrYmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzOTk3MjkyCWZpbGU6VG94aXVtTGF1bmNoZXJfMC4xLjIyX3g2NC1zZXR1cC5leGUKQW1WVjFRUGg5MTJNenM5dzljSllmdWRnU2x1YkRzYWNpQW5ueE1BOGxaVklRYVdRWU1TeTBrRE5HM1o0Vjk2dXg4SFdpRGxGMis4ejhTSXcwd0wrQlE9PQo=",
-      "url": "https://github.com/TOxIT/toxium-launcher/releases/download/launcher-v0.1.22/ToxiumLauncher_0.1.22_x64-setup.exe",
-      "sizeBytes": 18682585
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTm52OVFEQVM3UUp5Q3hWVGg2TnNUNFFLNUZXRzBodVZ5c3JVUkxRTS9SaGRUU3hZVCtTSmNZWU9JdXBYTDFYVjJtelI1eW5heUNrVTJZMFVrZjcreEF2SE9JRzQ1SndNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njc2NDE2CWZpbGU6VG94aXVtTGF1bmNoZXJfMC4yLjBfeDY0LXNldHVwLmV4ZQo2Q0tsQ2RTcGl0NE9LUFBSdWJBNVpUdGcwVWFwalpldlhxS2lDUTBVQkRpbStJMlhIYjNicGZ4SmZFU3RWVUNWcFEyUTgrMnhNVCthb2NzU0UwQTdBZz09Cg==",
+      "url": "https://github.com/TOxIT/toxium-launcher/releases/download/launcher-v0.2.0/ToxiumLauncher_0.2.0_x64-setup.exe",
+      "sizeBytes": 19216442
     }
   }
 }
